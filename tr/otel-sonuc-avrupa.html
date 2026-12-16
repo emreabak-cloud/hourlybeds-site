@@ -57,8 +57,15 @@
 </script>
    <meta charset="utf-8">
    <meta http-equiv="x-ua-compatible" content="ie=edge">
-<title>İstanbul Saatlik Oteller ve Transit Odalar | HourlyBeds</title>
-   <meta name="description" content="En seçkin saatlik otelleri ve lüks transit süitleri HourlyBeds'te keşfedin. İstanbul yakınında 3, 6 veya 9 saatlik ses yalıtımlı odaları kolayca kiralayın; konforla dinlenin ve tazelenin.">
+<title>İstanbul Avrupa Yakası Saatlik Oteller ve Transit Odalar | HourlyBeds</title>
+   <meta name="description" content="İstanbul Avrupa Yakası'nda saatlik otelleri ve transit süitleri HourlyBeds'te keşfedin. 3, 6 veya 9 saatlik odaları kolayca kiralayın; konforla dinlenin ve tazelenin.">
+<link rel="canonical" href="https://www.hourlybeds.com/otel-sonuc-avrupa">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="İstanbul Avrupa Yakası Saatlik Oteller ve Transit Odalar | HourlyBeds">
+<meta property="og:description" content="İstanbul Avrupa Yakası'nda saatlik otelleri ve transit süitleri HourlyBeds'te keşfedin. 3, 6 veya 9 saatlik odaları kolayca kiralayın; konforla dinlenin ve tazelenin.">
+<meta property="og:url" content="https://www.hourlybeds.com/otel-sonuc-avrupa">
+<meta property="og:site_name" content="HourlyBeds by TourQuaz">
      <meta name="viewport" content="width=device-width, initial-scale=1">
 
    <!-- Place favicon.ico in the root directory -->
@@ -417,7 +424,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Otel Sonuçları</title>
     <link rel="stylesheet" href="/assets/css/otel-stil.css">
     </head>
 <body>
@@ -1095,14 +1101,14 @@
 document.addEventListener("DOMContentLoaded", function () {
     const filterLinks = document.querySelectorAll(".tp-horizontal-scroll-container .tp-scroll-item");
     const hotelWrappers = document.querySelectorAll(".tp-hotel-card-wrapper");
-    const activeFilter = "ist-avrupa"; 
+    const pageFilter = "ist-avrupa"; 
 
     // 1. URL'den veya tarayıcı hafızasından aktif filtreyi oku
     const urlParams = new URLSearchParams(window.location.search);
     let activeFilter = urlParams.get('bolge');
     
     if (!activeFilter) {
-        activeFilter = localStorage.getItem("selectedHotelFilter") || "all";
+        activeFilter = pageFilter;
     }
     
     activeFilter = activeFilter.trim().toLowerCase();
