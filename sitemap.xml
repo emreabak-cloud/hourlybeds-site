@@ -1977,7 +1977,7 @@
        <priority>0.6400</priority>
   </url>
   <url>
-       <loc>https://www.hourlybeds.com/en/index</loc>
+       <loc>https://www.hourlybeds.com/en/</loc>
        <lastmod>2026-11-17T09:00:00+00:00</lastmod>
        <changefreq>weekly</changefreq>
        <priority>0.6400</priority>
@@ -2285,6 +2285,102 @@
   <url>
        <loc>https://www.hourlybeds.com/blog/sadece-kaldigin-kadar-ode-akilli-konaklama-rehberi</loc>
        <lastmod>2026-11-17T09:00:00+00:00</lastmod>
+       <changefreq>weekly</changefreq>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://www.hourlybeds.com/en/otel-sonuc-airport</loc>
+       <lastmod>2026-12-30T09:00:00+00:00</lastmod>
+       <changefreq>weekly</changefreq>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://www.hourlybeds.com/en/otel-sonuc-anadolu</loc>
+       <lastmod>2026-12-30T09:00:00+00:00</lastmod>
+       <changefreq>weekly</changefreq>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://www.hourlybeds.com/en/otel-sonuc-ankara</loc>
+       <lastmod>2026-12-30T09:00:00+00:00</lastmod>
+       <changefreq>weekly</changefreq>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://www.hourlybeds.com/en/otel-sonuc-avrupa</loc>
+       <lastmod>2026-12-30T09:00:00+00:00</lastmod>
+       <changefreq>weekly</changefreq>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://www.hourlybeds.com/en/otel-sonuc-bakirkoy</loc>
+       <lastmod>2026-12-30T09:00:00+00:00</lastmod>
+       <changefreq>weekly</changefreq>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://www.hourlybeds.com/en/otel-sonuc-besiktas</loc>
+       <lastmod>2026-12-30T09:00:00+00:00</lastmod>
+       <changefreq>weekly</changefreq>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://www.hourlybeds.com/en/otel-sonuc-is-premium-suit</loc>
+       <lastmod>2026-12-30T09:00:00+00:00</lastmod>
+       <changefreq>weekly</changefreq>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://www.hourlybeds.com/en/otel-sonuc-izmir</loc>
+       <lastmod>2026-12-30T09:00:00+00:00</lastmod>
+       <changefreq>weekly</changefreq>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://www.hourlybeds.com/en/otel-sonuc-kadikoy</loc>
+       <lastmod>2026-12-30T09:00:00+00:00</lastmod>
+       <changefreq>weekly</changefreq>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://www.hourlybeds.com/en/otel-sonuc-ses-yalitimli-ozel-odalar</loc>
+       <lastmod>2026-12-30T09:00:00+00:00</lastmod>
+       <changefreq>weekly</changefreq>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://www.hourlybeds.com/en/otel-sonuc-taksim</loc>
+       <lastmod>2026-12-30T09:00:00+00:00</lastmod>
+       <changefreq>weekly</changefreq>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://www.hourlybeds.com/en/otel-sonuc-vip-jakuzili-suit</loc>
+       <lastmod>2026-12-30T09:00:00+00:00</lastmod>
+       <changefreq>weekly</changefreq>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://www.hourlybeds.com/en/otel-sonuc</loc>
+       <lastmod>2026-12-30T09:00:00+00:00</lastmod>
+       <changefreq>weekly</changefreq>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://www.hourlybeds.com/tr/the-great%20-airport-hotel</loc>
+       <lastmod>2026-12-30T09:00:00+00:00</lastmod>
+       <changefreq>weekly</changefreq>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://www.hourlybeds.com/en/the-great%20-airport-hotel</loc>
+       <lastmod>2026-12-30T09:00:00+00:00</lastmod>
+       <changefreq>weekly</changefreq>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://www.hourlybeds.com/en/restwon-suit-saatlik</loc>
+       <lastmod>2026-12-30T09:00:00+00:00</lastmod>
        <changefreq>weekly</changefreq>
        <priority>0.6400</priority>
   </url>
