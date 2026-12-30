@@ -4,7 +4,7 @@
     
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rezervasyonunuz Onaylandı! - TourQuaz Travel</title>
+    <title>Rezervasyonunuz Onaylandı! - HourlyBeds</title>
    <link rel="shortcut icon" type="image/x-icon" href="/assets/img/logo/favicon.png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
@@ -90,7 +90,7 @@
 <body>
 
 <div class="navbar">
-    <div class="logo">TourQuaz<span>Travel</span></div>
+    <div class="logo"><span>Hourly</span>Beds</div>
     <div style="font-size: 14px; color: var(--text-muted);"><i class="fa-solid fa-phone"></i> +(90) 212 999 96 42</div>
 </div>
 
@@ -99,7 +99,7 @@
     <div class="card left-column">
         <img class="room-preview-image" src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1200&q=80" alt="VIP Premium Oda">
         <div>
-            <div class="room-title">TourQuaz VIP Premium Oda</div>
+            <div class="room-title" id="res-hotel">Oteliniz</div>
             <p style="color: var(--text-muted); font-size: 14px; line-height: 1.5; margin-top: 5px;">Rezervasyonunu yaptığınız bu konsept odamız tam izole, ses yalıtımlı ve üst düzey lüks materyallerle döşenmiştir.</p>
         </div>
         <div>
@@ -112,10 +112,9 @@
             </div>
         </div>
         <div class="hotel-location">
-            <strong style="color: var(--primary-color); font-size: 14px;"><i class="fa-solid fa-location-dot"></i> Otel Adres Bilgisi:</strong>
+            <strong style="color: var(--primary-color); font-size: 14px;"><i class="fa-solid fa-location-dot"></i> Otel Konumu:</strong>
             <span style="display: block; margin-top: 6px; font-size: 13px; color: #334155;">
-                TourQuaz Center Hotel & Luxury Suites<br>
-                Barbaros Bulvarı, No: 142, Beşiktaş / İstanbul
+                <a id="res-map" href="https://www.google.com/maps" target="_blank" rel="noopener" style="color: var(--primary-color); font-weight: 600;">Google Haritalar’da aç</a>
             </span>
         </div>
     </div>
@@ -175,6 +174,11 @@ window.addEventListener('DOMContentLoaded', function() {
     const isConfirmed = urlParams.get('status');
 
     // 1. Ekrandaki Voucher Alanlarını Doldur
+    const hotelName = urlParams.get('hotel');
+    if (hotelName) {
+        document.getElementById('res-hotel').innerText = hotelName;
+        document.getElementById('res-map').href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(hotelName);
+    }
     if(document.getElementById('res-amount'))   document.getElementById('res-amount').innerText = urlParams.get('total') || '0.00';
     if(document.getElementById('cust-name'))    document.getElementById('cust-name').innerText = urlParams.get('name') || 'Misafirimiz';
     if(document.getElementById('res-time'))     document.getElementById('res-time').innerText = urlParams.get('time') || '---';
