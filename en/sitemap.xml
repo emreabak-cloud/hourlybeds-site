@@ -1041,6 +1041,12 @@
        <priority>0.4096</priority>
   </url>
   <url>
+       <loc>https://www.hourlybeds.com/tr/istanbul-airport-express-hotel</loc>
+       <lastmod>2026-12-30T09:00:00+00:00</lastmod>
+       <changefreq>daily</changefreq>
+       <priority>0.4096</priority>
+  </url>
+  <url>
        <loc>https://www.hourlybeds.com/tr/grand-ozer-hotel</loc>
        <lastmod>2026-07-10T00:37:23+00:00</lastmod>
        <changefreq>daily</changefreq>
